@@ -1,0 +1,15 @@
+# InterviewCracker AI - Deployment Configuration for Render
+
+# This file tells Render how to build and start the Node.js backend
+
+buildCommand: npm install
+startCommand: npm start
+
+# Environment Variables to set in Render Dashboard:
+# NODE_ENV=production
+# PORT=10000 (Render uses 10000 by default)
+# MONGODB_URI=<your Atlas connection string>
+# JWT_SECRET=<your jwt secret>
+# JWT_EXPIRE=30d
+# GEMINI_API_KEY=<your gemini api key>
+# CLIENT_URL=<your vercel frontend URL>
